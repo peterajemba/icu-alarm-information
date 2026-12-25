@@ -1,0 +1,99 @@
+{
+ "by_gamma": {
+  "0.25": {
+   "cases": 3777,
+   "violations": 50,
+   "max_rel_gain": 0.04024636753513476
+  },
+  "0.5": {
+   "cases": 3733,
+   "violations": 99,
+   "max_rel_gain": 0.07398127022150006
+  },
+  "0.75": {
+   "cases": 3725,
+   "violations": 134,
+   "max_rel_gain": 0.11858403339736184
+  },
+  "1.0": {
+   "cases": 3773,
+   "violations": 158,
+   "max_rel_gain": 0.15012392866732663
+  },
+  "1.5": {
+   "cases": 3844,
+   "violations": 175,
+   "max_rel_gain": 0.24861861021761114
+  },
+  "2.0": {
+   "cases": 3708,
+   "violations": 212,
+   "max_rel_gain": 0.2367310089262412
+  },
+  "4.0": {
+   "cases": 3727,
+   "violations": 118,
+   "max_rel_gain": 0.5014686940713309
+  },
+  "8.0": {
+   "cases": 3713,
+   "violations": 57,
+   "max_rel_gain": 0.27399592059042954
+  }
+ },
+ "by_c_light": {
+  "0-0.25": {
+   "cases": 7392,
+   "violations": 3
+  },
+  "0.25-0.5": {
+   "cases": 7555,
+   "violations": 44
+  },
+  "0.5-0.75": {
+   "cases": 7685,
+   "violations": 266
+  },
+  "0.75-1": {
+   "cases": 7368,
+   "violations": 690
+  }
+ },
+ "by_kind": {
+  "0": {
+   "cases": 7500,
+   "violations": 106
+  },
+  "1": {
+   "cases": 7500,
+   "violations": 108
+  },
+  "2": {
+   "cases": 7500,
+   "violations": 217
+  },
+  "3": {
+   "cases": 7500,
+   "violations": 572
+  }
+ },
+ "binormal": {
+  "cases": 375,
+  "violations": 0,
+  "by_gamma": {
+   "0.5": 0,
+   "1": 0,
+   "2": 0,
+   "4": 0,
+   "8": 0
+  },
+  "worst": [
+   0.8,
+   0.5,
+   0.5,
+   0.1,
+   0.0,
+   0.7155417527999337
+  ]
+ }
+}

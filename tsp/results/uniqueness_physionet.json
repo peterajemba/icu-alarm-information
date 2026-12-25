@@ -1,0 +1,335 @@
+{
+ "summary": {
+  "folds": 25,
+  "rho_nd": 5,
+  "all_single_peak": 23,
+  "worst_drop": -0.049354602073435005,
+  "mean_levels": 14.72,
+  "second_peaks": [
+   {
+    "fold": 12,
+    "gamma": 0.5,
+    "best": 0.30023335922453903,
+    "second": 0.29962168453927673,
+    "second_over_best": 0.9979626691489508,
+    "pass_rates": [
+     0.5416666666666666,
+     0.42333333333333334
+    ]
+   },
+   {
+    "fold": 13,
+    "gamma": 4,
+    "best": 0.18119012895995093,
+    "second": 0.18006738431522254,
+    "second_over_best": 0.9938034999413431,
+    "pass_rates": [
+     0.315,
+     0.205
+    ]
+   }
+  ]
+ },
+ "folds": [
+  {
+   "levels": 14,
+   "rho_nd": false,
+   "worst_drop": -0.025936290768380332,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 18,
+   "rho_nd": true,
+   "worst_drop": 0.0,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 17,
+   "rho_nd": false,
+   "worst_drop": -0.006651085792189981,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 12,
+   "rho_nd": false,
+   "worst_drop": -0.02183999767638456,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 15,
+   "rho_nd": false,
+   "worst_drop": -0.002521648546336963,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 15,
+   "rho_nd": false,
+   "worst_drop": -0.01065313582146965,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 13,
+   "rho_nd": false,
+   "worst_drop": -0.02384212751038911,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 14,
+   "rho_nd": false,
+   "worst_drop": -0.003948175682991106,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 13,
+   "rho_nd": false,
+   "worst_drop": -0.029568974774454193,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 13,
+   "rho_nd": false,
+   "worst_drop": -0.019583491334830172,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 14,
+   "rho_nd": true,
+   "worst_drop": 0.0,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 17,
+   "rho_nd": false,
+   "worst_drop": -0.021642246642246676,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 16,
+   "rho_nd": false,
+   "worst_drop": -0.021489819385792752,
+   "J_peaks": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 16,
+   "rho_nd": false,
+   "worst_drop": -0.049354602073435005,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "levels": 18,
+   "rho_nd": false,
+   "worst_drop": -0.011651286281383677,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 11,
+   "rho_nd": true,
+   "worst_drop": 0.0,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 15,
+   "rho_nd": true,
+   "worst_drop": 0.0,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 16,
+   "rho_nd": false,
+   "worst_drop": -0.00397662147167982,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 11,
+   "rho_nd": true,
+   "worst_drop": 0.0,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 16,
+   "rho_nd": false,
+   "worst_drop": -0.007230475999770114,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 15,
+   "rho_nd": false,
+   "worst_drop": -0.0015993521611501471,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 15,
+   "rho_nd": false,
+   "worst_drop": -0.001849198516706757,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 15,
+   "rho_nd": false,
+   "worst_drop": -0.00968569405062382,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 13,
+   "rho_nd": false,
+   "worst_drop": -0.015266125555894933,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "levels": 16,
+   "rho_nd": false,
+   "worst_drop": -0.0010612859994772739,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ]
+}

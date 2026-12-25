@@ -1,0 +1,12 @@
+entry,event,TPR,TNR,score,PPV,bits_per_passed_alarm,MI_bits_per_alarm,J_prob_matching,wasted_per_100_alarms,cost_ratio_where_J_is_flat
+No suppression (monitor alone),both,1.0,0.0,31.4,0.314,0.0,0.0,0.314,21.5,5.37
+Plesinger et al.,real-time,0.93,0.87,81.7,0.766,1.287,0.462,0.712,6.8,1.61
+Plesinger et al.,retrospective,0.95,0.88,84.87,0.784,1.32,0.505,0.745,6.5,1.55
+Krasteva et al.,real-time,0.92,0.87,80.48,0.764,1.283,0.448,0.703,6.8,1.62
+Krasteva et al.,retrospective,0.93,0.88,82.33,0.78,1.313,0.476,0.725,6.4,1.56
+Kalidas and Tamil,real-time,0.94,0.82,79.76,0.705,1.167,0.411,0.663,8.7,1.84
+Kalidas and Tamil,retrospective,0.94,0.86,82.31,0.754,1.265,0.462,0.709,7.2,1.65
+Fallet et al.,real-time,0.95,0.76,77.12,0.644,1.037,0.361,0.612,10.6,2.1
+Fallet et al.,retrospective,0.99,0.8,84.9,0.694,1.144,0.472,0.687,9.5,1.88
+Hoog Antink et al.,real-time,0.95,0.78,78.41,0.664,1.081,0.381,0.631,10.0,2.01
+Hoog Antink et al.,retrospective,0.93,0.76,74.76,0.639,1.026,0.334,0.595,10.5,2.13

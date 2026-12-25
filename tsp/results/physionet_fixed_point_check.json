@@ -1,0 +1,470 @@
+{
+ "summary": {
+  "resp": {
+   "share_bracketed": 1.0,
+   "share_unimodal": 1.0,
+   "mean_blocks": 15.52,
+   "mean_gap_chosen_minus_predicted": 0.10636037448361486,
+   "mean_gap_predicted_minus_next_lower": 0.081765089414315
+  },
+  "score": {
+   "share_bracketed": 1.0,
+   "share_unimodal": 1.0,
+   "mean_blocks": 15.52,
+   "mean_gap_chosen_minus_predicted": 0.07000487118463006,
+   "mean_gap_predicted_minus_next_lower": 0.053035284111631296
+  }
+ },
+ "folds": [
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5,
+    "next_lower": 0.26666666666666666,
+    "predicted": 0.40702479338842973,
+    "n_blocks": 15,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.25,
+    "next_lower": 0.19047619047619047,
+    "predicted": 0.20660146699266502,
+    "n_blocks": 15,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.6153846153846154,
+    "next_lower": 0.3333333333333333,
+    "predicted": 0.4266666666666667,
+    "n_blocks": 19,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.2222222222222222,
+    "next_lower": 0.15,
+    "predicted": 0.20345252774352648,
+    "n_blocks": 19,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5238095238095238,
+    "next_lower": 0.3076923076923077,
+    "predicted": 0.4036885245901639,
+    "n_blocks": 18,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3076923076923077,
+    "next_lower": 0.2,
+    "predicted": 0.20809248554913287,
+    "n_blocks": 18,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.6,
+    "next_lower": 0.3333333333333333,
+    "predicted": 0.41983122362869196,
+    "n_blocks": 13,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.22413793103448276,
+    "next_lower": 0.11009174311926606,
+    "predicted": 0.20541205412054123,
+    "n_blocks": 13,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.6808510638297872,
+    "next_lower": 0.3793103448275862,
+    "predicted": 0.4381188118811881,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3,
+    "next_lower": 0.16666666666666666,
+    "predicted": 0.20479041916167667,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.42028985507246375,
+    "next_lower": 0.36363636363636365,
+    "predicted": 0.38167938931297707,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.22727272727272727,
+    "next_lower": 0.14285714285714285,
+    "predicted": 0.20904645476772613,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.7192982456140351,
+    "next_lower": 0.4,
+    "predicted": 0.4368932038834951,
+    "n_blocks": 14,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.2647058823529412,
+    "next_lower": 0.2,
+    "predicted": 0.20817843866171,
+    "n_blocks": 14,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5106382978723404,
+    "next_lower": 0.3333333333333333,
+    "predicted": 0.3976833976833977,
+    "n_blocks": 15,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.21739130434782608,
+    "next_lower": 0.18181818181818182,
+    "predicted": 0.20120481927710837,
+    "n_blocks": 15,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.41935483870967744,
+    "next_lower": 0.35135135135135137,
+    "predicted": 0.38783269961977185,
+    "n_blocks": 14,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3333333333333333,
+    "next_lower": 0.125,
+    "predicted": 0.20024271844660194,
+    "n_blocks": 14,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.6511627906976745,
+    "next_lower": 0.1935483870967742,
+    "predicted": 0.4222689075630252,
+    "n_blocks": 14,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.6511627906976745,
+    "next_lower": 0.1935483870967742,
+    "predicted": 0.20424107142857142,
+    "n_blocks": 14,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5,
+    "next_lower": 0.37254901960784315,
+    "predicted": 0.42376681614349776,
+    "n_blocks": 15,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.25,
+    "next_lower": 0.1308411214953271,
+    "predicted": 0.20336943441636582,
+    "n_blocks": 15,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.46153846153846156,
+    "next_lower": 0.25,
+    "predicted": 0.38321167883211676,
+    "n_blocks": 18,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.2222222222222222,
+    "next_lower": 0.18181818181818182,
+    "predicted": 0.2037691401648999,
+    "n_blocks": 18,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.42857142857142855,
+    "next_lower": 0.25,
+    "predicted": 0.39763779527559057,
+    "n_blocks": 17,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.23529411764705882,
+    "next_lower": 0.13793103448275862,
+    "predicted": 0.20493827160493827,
+    "n_blocks": 17,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.46153846153846156,
+    "next_lower": 0.2962962962962963,
+    "predicted": 0.4068825910931174,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.25,
+    "next_lower": 0.13286713286713286,
+    "predicted": 0.20491803278688522,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.47619047619047616,
+    "next_lower": 0.3888888888888889,
+    "predicted": 0.398406374501992,
+    "n_blocks": 19,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3157894736842105,
+    "next_lower": 0.13333333333333333,
+    "predicted": 0.2021276595744681,
+    "n_blocks": 19,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5714285714285714,
+    "next_lower": 0.3,
+    "predicted": 0.4184549356223176,
+    "n_blocks": 11,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.22784810126582278,
+    "next_lower": 0.16,
+    "predicted": 0.20787207872078717,
+    "n_blocks": 11,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.4444444444444444,
+    "next_lower": 0.21052631578947367,
+    "predicted": 0.3892988929889299,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.21052631578947367,
+    "next_lower": 0.17307692307692307,
+    "predicted": 0.2019347037484885,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5294117647058824,
+    "next_lower": 0.3333333333333333,
+    "predicted": 0.4269911504424779,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3076923076923077,
+    "next_lower": 0.18181818181818182,
+    "predicted": 0.204225352112676,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5714285714285714,
+    "next_lower": 0.3448275862068966,
+    "predicted": 0.4104166666666666,
+    "n_blocks": 12,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.23404255319148937,
+    "next_lower": 0.15625,
+    "predicted": 0.2048780487804878,
+    "n_blocks": 12,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5,
+    "next_lower": 0.375,
+    "predicted": 0.4019607843137255,
+    "n_blocks": 17,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3125,
+    "next_lower": 0.125,
+    "predicted": 0.19953051643192488,
+    "n_blocks": 17,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.43333333333333335,
+    "next_lower": 0.3488372093023256,
+    "predicted": 0.4074074074074074,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.25,
+    "next_lower": 0.12280701754385964,
+    "predicted": 0.20048019207683068,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.4117647058823529,
+    "next_lower": 0.375,
+    "predicted": 0.388086642599278,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.25,
+    "next_lower": 0.09411764705882351,
+    "predicted": 0.19614921780986766,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.4827586206896552,
+    "next_lower": 0.36666666666666664,
+    "predicted": 0.40248962655601656,
+    "n_blocks": 15,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.20833333333333334,
+    "next_lower": 0.14285714285714285,
+    "predicted": 0.2068126520681265,
+    "n_blocks": 15,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.5,
+    "next_lower": 0.3333333333333333,
+    "predicted": 0.4184549356223176,
+    "n_blocks": 14,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.2727272727272727,
+    "next_lower": 0.08571428571428572,
+    "predicted": 0.20345252774352648,
+    "n_blocks": 14,
+    "local_maxima": 1
+   }
+  },
+  {
+   "resp": {
+    "bracket": true,
+    "chosen": 0.45454545454545453,
+    "next_lower": 0.35714285714285715,
+    "predicted": 0.41358024691358025,
+    "n_blocks": 16,
+    "local_maxima": 1
+   },
+   "score": {
+    "bracket": true,
+    "chosen": 0.3,
+    "next_lower": 0.15,
+    "predicted": 0.1990521327014218,
+    "n_blocks": 16,
+    "local_maxima": 1
+   }
+  }
+ ]
+}

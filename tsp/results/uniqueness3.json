@@ -1,0 +1,430 @@
+{
+ "binormal": [
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.05,
+   "d": 0.5
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.05,
+   "d": 1
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.05,
+   "d": 2
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.05,
+   "d": 3
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.05,
+   "d": 4
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.1,
+   "d": 0.5
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.1,
+   "d": 1
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.1,
+   "d": 2
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.1,
+   "d": 3
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.1,
+   "d": 4
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.314,
+   "d": 0.5
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.314,
+   "d": 1
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.314,
+   "d": 2
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.314,
+   "d": 3
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.314,
+   "d": 4
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.5,
+   "d": 0.5
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.5,
+   "d": 1
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.5,
+   "d": 2
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.5,
+   "d": 3
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.5,
+   "d": 4
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.8,
+   "d": 0.5
+  },
+  {
+   "U_logconcave": true,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.8,
+   "d": 1
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.8,
+   "d": 2
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": true,
+   "lnEta_IFR": true,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.8,
+   "d": 3
+  },
+  {
+   "U_logconcave": false,
+   "U_IFR": false,
+   "lnEta_IFR": false,
+   "rho_nd": true,
+   "J_peaks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "info_peaks": 1,
+   "pi": 0.8,
+   "d": 4
+  }
+ ],
+ "random": {
+  "cases": 400,
+  "lnEtaIFR_and_not_rho_nd": 0,
+  "U_IFR_and_not_lnEtaIFR": 0,
+  "rho_nd": 358,
+  "rho_nd_and_some_J_multi": 0,
+  "not_rho_nd_and_some_J_multi": 7,
+  "not_rho_nd": 42,
+  "info_multi": 4,
+  "info_multi_given_rho_nd": 2
+ },
+ "exception_case": {
+  "U_logconcave": false,
+  "U_IFR": false,
+  "lnEta_IFR": false,
+  "rho_nd": false,
+  "J_peaks": [
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "info_peaks": 1
+ },
+ "physionet": null
+}
