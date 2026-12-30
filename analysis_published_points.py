@@ -19,6 +19,7 @@ ENTRIES = {  # name: (realtime TPR, TNR), (retrospective TPR, TNR), Table 3
     "Kalidas and Tamil": ((0.94, 0.82), (0.94, 0.86)),
     "Fallet et al.": ((0.95, 0.76), (0.99, 0.80)),
     "Hoog Antink et al.": ((0.95, 0.78), (0.93, 0.76)),
+    "Eerikäinen et al.": ((0.93, 0.80), (0.95, 0.83)),
 }
 rows = []
 def add(name, event, s, tnr):
